@@ -1,0 +1,31 @@
+!! PLEASE REVIEW THIS LOG FOR SENSITIVE INFORMATION BEFORE SHARING !!
+
+Dart Code extension: 3.29.0
+Flutter extension: 3.29.0 (activated)
+
+App: Visual Studio Code
+Version: 1.62.1
+Platform: win
+
+HTTP_PROXY: undefined
+NO_PROXY: undefined
+
+Logging Categories:
+    FlutterDaemon
+
+Sun Dec 12 2021 [11:42:10 GMT+0700 (Western Indonesia Time)] Log file started
+[11:42:10] [FlutterDaemon] [Info] Spawning C:\flutter\bin\flutter.bat with args ["daemon"]
+[11:42:10] [FlutterDaemon] [Info] ..  in C:\flutter
+[11:42:10] [FlutterDaemon] [Info] ..  with {"toolEnv":{"FLUTTER_HOST":"VSCode","PUB_ENVIRONMENT":"vscode.dart-code"}}
+[11:42:10] [FlutterDaemon] [Info]     PID: 9516
+[11:42:10] [FlutterDaemon] [Info] ==> [{"id":"1","method":"emulator.getEmulators"}]
+[11:42:10] [FlutterDaemon] [Info] Process terminated! null, SIGTERM
+[11:42:27] [FlutterDaemon] [Info] <== [{"event":"daemon.connected","params":{"version":"0.6.1","pid":8684}}]
+[11:42:27] [FlutterDaemon] [Info] ==> [{"id":"2","method":"device.enable"}]
+[11:42:27] [FlutterDaemon] [Info] <== [{"event":"daemon.logMessage","params":{"level":"status","message":"╔════════════════════════════════════════════════════════════════════════════╗\n║ A new version of Flutter is available!                                     ║\n║                                                                            ║\n║ To update to the latest version, run \"flutter upgrade\".                    ║\n╚════════════════════════════════════════════════════════════════════════════╝\n"}}]
+[11:42:27] [FlutterDaemon] [Info] <== [{"event":"daemon.logMessage","params":{"level":"status","message":"Starting device daemon..."}}]
+[11:42:27] [FlutterDaemon] [Info] <== [{"id":"2"}]
+[11:42:27] [FlutterDaemon] [Info] <== [{"id":"1","result":[{"id":"Pixel_XL_API_30","name":"Pixel XL API 30","category":"mobile","platformType":"android"}]}]
+[11:43:11] [FlutterDaemon] [Info] ==> [{"id":"3","method":"daemon.shutdown"}]
+[11:43:11] [FlutterDaemon] [Info] <== [{"id":"3"}]
+Sun Dec 12 2021 [11:43:11 GMT+0700 (Western Indonesia Time)] Log file ended
