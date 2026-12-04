@@ -1,0 +1,181 @@
+{
+ "boards": {
+  "TripNFHistory.dc.html": {
+   "h": 972,
+   "page": "old",
+   "title": "Business trip new flow · history, needs your action",
+   "w": 390,
+   "x": 7117,
+   "y": 8574
+  },
+  "TripNFMain.dc.html": {
+   "h": 1508,
+   "page": "old",
+   "title": "Business trip new flow · 1 main, Other Employee by NIK",
+   "w": 390,
+   "x": 8057,
+   "y": 8574
+  },
+  "TripNFTransport.dc.html": {
+   "h": 1257,
+   "page": "old",
+   "title": "Business trip new flow · 2 transport, international with passport",
+   "w": 390,
+   "x": 8527,
+   "y": 8574
+  },
+  "TripNFHotel.dc.html": {
+   "h": 1056,
+   "page": "old",
+   "title": "Business trip new flow · 3 hotel, rooms and smoking",
+   "w": 390,
+   "x": 8997,
+   "y": 8574
+  },
+  "TripNFSmoking.dc.html": {
+   "h": 844,
+   "page": "old",
+   "title": "Business trip new flow · smoking dropdown",
+   "w": 390,
+   "x": 9467,
+   "y": 8574
+  },
+  "TripNFCheck.dc.html": {
+   "h": 1033,
+   "page": "old",
+   "title": "Business trip new flow · check booking",
+   "w": 390,
+   "x": 10877,
+   "y": 8574
+  },
+  "TripNFRejectBooking.dc.html": {
+   "h": 844,
+   "page": "old",
+   "title": "Business trip new flow · reject booking with reasons",
+   "w": 390,
+   "x": 11347,
+   "y": 8574
+  },
+  "TripNFDetail.dc.html": {
+   "h": 937,
+   "page": "old",
+   "title": "Business trip new flow · detail, issued",
+   "w": 390,
+   "x": 11817,
+   "y": 8574
+  },
+  "TripNFChange.dc.html": {
+   "h": 844,
+   "page": "old",
+   "title": "Business trip new flow · change or cancel",
+   "w": 390,
+   "x": 12287,
+   "y": 8574
+  },
+  "TripNFReschedule.dc.html": {
+   "h": 844,
+   "page": "old",
+   "title": "Business trip new flow · reschedule, choose items and dates",
+   "w": 390,
+   "x": 12757,
+   "y": 8574
+  },
+  "TripNFRequested.dc.html": {
+   "h": 1187,
+   "page": "old",
+   "title": "Business trip new flow · reschedule requested",
+   "w": 390,
+   "x": 13227,
+   "y": 8574
+  },
+  "TripNFRescheduleRejected.dc.html": {
+   "h": 1101,
+   "page": "old",
+   "title": "Business trip new flow · reschedule rejected, two badges",
+   "w": 390,
+   "x": 13697,
+   "y": 8574
+  },
+  "TripNFCancelTrip.dc.html": {
+   "h": 844,
+   "page": "old",
+   "title": "Business trip new flow · cancel whole trip warning",
+   "w": 390,
+   "x": 14167,
+   "y": 8574
+  },
+  "TripNFCancelItem.dc.html": {
+   "h": 844,
+   "page": "old",
+   "title": "Business trip new flow · cancel one item warning",
+   "w": 390,
+   "x": 14637,
+   "y": 8574
+  },
+  "TripNFMssList.dc.html": {
+   "h": 879,
+   "page": "old",
+   "title": "Business trip new flow · MSS list, request labels",
+   "w": 390,
+   "x": 15107,
+   "y": 8574
+  },
+  "TripNFMssReschedule.dc.html": {
+   "h": 844,
+   "page": "old",
+   "title": "Business trip new flow · MSS reschedule, old and new dates",
+   "w": 390,
+   "x": 15577,
+   "y": 8574
+  },
+  "TripNFMssCancel.dc.html": {
+   "h": 844,
+   "page": "old",
+   "title": "Business trip new flow · MSS cancellation",
+   "w": 390,
+   "x": 16047,
+   "y": 8574
+  },
+  "TripNFWho.dc.html": {
+   "h": 844,
+   "page": "old",
+   "title": "Business trip new flow · who is this trip for (same as the app)",
+   "w": 390,
+   "x": 7587,
+   "y": 8574
+  },
+  "TripNFReview.dc.html": {
+   "h": 1082,
+   "page": "old",
+   "title": "Business trip new flow · summary",
+   "w": 390,
+   "x": 9937,
+   "y": 8574
+  },
+  "TripNFSubmit.dc.html": {
+   "h": 844,
+   "page": "old",
+   "title": "Business trip new flow · submit confirm",
+   "w": 390,
+   "x": 10407,
+   "y": 8574
+  },
+  "TripNFRentalCar.dc.html": {
+   "h": 1000,
+   "page": "old",
+   "title": "Business trip new flow · 2 transport, rental car",
+   "w": 390,
+   "x": 16517,
+   "y": 8574
+  }
+ },
+ "note": {
+  "kind": "title1",
+  "maxW": 5070,
+  "page": "old",
+  "text": "5c · Business trip new flow (2026-11-03), from the analyst diagrams. Guest trips drop the superior: no approver line, reschedule and cancel go straight to Office Management.",
+  "w": 240,
+  "x": 7117,
+  "y": 8314
+ }
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cancel hotel</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}a:hover{opacity:.85}
+svg{display:block}
+.cap{font-size:12px;color:#64748B}
+.grp{font-size:12px;color:#64748B;padding:14px 0 8px}
+.card{display:flex;flex-direction:column;gap:10px;border:1px solid #E2E8F0;border-radius:16px;padding:14px;margin-bottom:10px;background:#FFFFFF}
+.ic{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex:none}
+.tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.t1{font-size:14px;font-weight:500}
+.t2{font-size:12px;color:#64748B}
+.kv{display:flex;font-size:13px;gap:8px}
+.kv span:first-child{width:84px;color:#64748B;flex:none}
+.badge{font-size:11.5px;font-weight:600;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.more{width:32px;height:32px;border:0;background:none;color:#64748B;display:flex;align-items:center;justify-content:center;padding:0;border-radius:999px;margin:-4px -6px 0 0}
+.row{width:100%;display:flex;align-items:center;gap:12px;padding:14px 0;border:0;border-bottom:1px solid #E2E8F0;background:none;font-family:inherit;text-align:left;color:#0A0F2C}
+.row .lb{width:112px;font-size:14px;color:#64748B;flex:none}
+.row .vl{flex:1;font-size:14px;font-weight:500}
+.fld{display:flex;flex-direction:column;gap:6px;padding:14px 0;border-bottom:1px solid #E2E8F0}
+.fld label{font-size:13px;color:#64748B}
+.fld input,.fld textarea{border:0;padding:0;font-family:inherit;font-size:15px;color:#0A0F2C;outline:none;background:transparent;resize:none}
+.sec{font-size:15px;font-weight:600;padding:18px 0 2px}
+.req{color:#B91C1C}
+.seg{display:grid;gap:4px;padding:4px;border-radius:999px;background:#F1F5F9}
+.seg button{height:38px;border:0;border-radius:999px;background:transparent;color:#334155;font-family:inherit;font-size:13px}
+.seg button[aria-checked=true]{background:#0A0F2C;color:#FFFFFF;font-weight:500}
+.sw{width:48px;height:28px;border:0;border-radius:999px;position:relative;flex:none;padding:0}
+.chip{height:32px;padding:0 14px;border-radius:999px;font-family:inherit;font-size:13px;white-space:nowrap;flex:none}
+.btn{height:40px;border-radius:999px;font-family:inherit;font-size:13px;font-weight:500;flex:1}
+
+</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;position:relative;overflow:hidden;background:#FFFFFF;font-family:'Geist',system-ui,sans-serif;color:#0A0F2C">
+<div aria-hidden="true" inert="" style="position:absolute;inset:0;filter:blur(1.5px)">
+<div style="background:radial-gradient(140% 90% at 85% 100%,#B9DCFF 0%,#4F8DF5 22%,#1E3A8A 48%,#0B1240 72%,#04061A 100%);color:#FFFFFF;padding:12px 16px 50px;display:flex;flex-direction:column;gap:14px"><div style="display:flex;align-items:center;justify-content:space-between;gap:6px"><a href="TripNFHistory.dc.html" aria-label="Back" style="width:40px;height:40px;margin-left:-10px;display:flex;align-items:center;justify-content:center;flex:none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></a><span style="display:flex;gap:6px"><span style="height:30px;padding:0 12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font-size:12px;display:flex;align-items:center;gap:6px"><span style="width:7px;height:7px;border-radius:999px;background:#4ADE80"></span>Trip Approved</span></span></div><span style="font-size:10.5px;letter-spacing:.08em;color:rgba(255,255,255,.75)">BUSINESS TRIP · DNS/2026/10/00031</span><div style="font-size:52px;font-weight:300;letter-spacing:-.03em;line-height:1">Medan</div><div style="font-size:13px;color:rgba(255,255,255,.8)">Tue 20 – Fri 23 Oct · 3 nights · Audit of field office</div></div><div style="background:#FFFFFF;border-radius:24px 24px 0 0;margin-top:-28px;position:relative;padding:16px 16px 110px"><div style="display:flex;flex-direction:column;gap:10px"><section class="card" aria-label="What'S Next" style="margin-bottom:0;gap:0px"><span class="cap" style="letter-spacing:.06em;font-weight:600">WHAT'S NEXT</span><div style="font-size:15px;font-weight:500;padding-top:8px">Your trip is ready</div><div style="font-size:13px;line-height:1.5;color:#475569;padding-top:4px">Tickets and hotel are issued. Finish the trip when you are back.</div></section><section class="card" aria-label="Transport And Hotel" style="margin-bottom:0;gap:0px"><span class="cap" style="letter-spacing:.06em;font-weight:600">TRANSPORT AND HOTEL</span><div style="padding:12px 0 0"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span style="font-size:12px;color:#64748B">Transport · Airplane</span><span class="badge" style="color:#15803D;background:#F0FDF4">Issued</span></div><div style="font-size:14px;font-weight:500;padding-top:4px">Garuda Indonesia · CGK → KNO</div><div class="t2" style="padding-top:2px">Depart Tue 20 Oct 07:00 · arrive 09:20</div><div style="padding-top:6px"><div class="kv" style="padding:5px 0;font-size:14px"><span>Ticket no.</span><span>126-4410028</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Price</span><span>Rp 1,850,000</span></div></div><div style="padding-top:8px;display:flex;justify-content:space-between;gap:12px"><a href="#" style="font-size:13px;font-weight:500;color:#1D4ED8">Open e-ticket</a><a href="TripNFCancelItem.dc.html" style="font-size:13px;font-weight:500;color:#B91C1C">Cancel this ticket</a></div></div><div style="height:1px;background:#F1F5F9;margin-top:14px"></div><div style="padding:12px 0 0"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span style="font-size:12px;color:#64748B">Hotel</span><span class="badge" style="color:#15803D;background:#F0FDF4">Issued</span></div><div style="font-size:14px;font-weight:500;padding-top:4px">Aston Medan</div><div class="t2" style="padding-top:2px">Check-in Tue 20 Oct · check-out Fri 23 Oct</div><div style="padding-top:8px"><div class="kv" style="padding:5px 0;font-size:14px"><span>Rooms</span><span>2 rooms</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Room 1</span><span>Deluxe · Non-smoking · Breakfast</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Room 2</span><span>Deluxe · Non-smoking · Not confirmed</span></div></div><div><div class="kv" style="padding:5px 0;font-size:14px"><span>GL no.</span><span>12/FRL-OM/X/2026</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Booked on</span><span>Mon 12 Oct 2026</span></div></div><div style="padding-top:8px;display:flex;justify-content:space-between;gap:12px"><a href="#" style="font-size:13px;font-weight:500;color:#1D4ED8">Open GL</a><a href="TripNFCancelItem.dc.html" style="font-size:13px;font-weight:500;color:#B91C1C">Cancel this hotel</a></div></div></section></div></div><div style="position:absolute;left:0;right:0;bottom:0;padding:12px 16px 24px;background:#FFFFFF;border-top:1px solid #F1F5F9;display:grid;grid-template-columns:1fr 1.5fr;gap:8px"><a href="TripFinish.dc.html" style="height:54px;border:1px solid #E2E8F0;border-radius:999px;box-sizing:border-box;background:#FFFFFF;color:#0A0F2C;font-size:15px;display:flex;align-items:center;justify-content:center">Finish trip</a><a href="TripNFChange.dc.html" style="height:54px;border-radius:999px;background:#0A0F2C;color:#FFFFFF;font-size:15px;font-weight:500;display:flex;align-items:center;justify-content:center">Change or cancel trip</a></div>
+</div>
+<div style="position:absolute;inset:0;background:rgba(4,6,26,.55)"></div>
+<div role="dialog" aria-modal="true" aria-label="Cancel this hotel" style="box-shadow:0 24px 60px rgba(4,6,26,.35);position:absolute;left:24px;right:24px;top:50%;transform:translateY(-50%);background:#FFFFFF;border-radius:24px;padding:24px 20px 18px;display:flex;flex-direction:column;gap:12px"><span style="width:48px;height:48px;border-radius:999px;background:#FFFBEB;color:#B45309;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2.5 20h19z"/><path d="M12 10v4M12 17h.01"/></svg></span><div style="font-size:18px;font-weight:600">Cancel this hotel?</div><div style="font-size:14px;line-height:1.5;color:#475569">Aston Medan, Tue 20 – Fri 23 Oct. Budi Santoso approves first. The rest of your trip stays. If everything is cancelled, the trip ends as Cancelled.</div><div class="fld" style="border-bottom:1.5px solid #0A0F2C"><label for="ci">Reason <span class="req">*</span></label><textarea id="ci" rows="2" placeholder="Why are you cancelling?"></textarea></div><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;padding-top:12px"><a href="TripNFDetail.dc.html" style="height:50px;border:1px solid #E2E8F0;border-radius:999px;box-sizing:border-box;font-size:15px;display:flex;align-items:center;justify-content:center">Keep hotel</a><a href="TripNFDetail.dc.html" style="height:50px;border-radius:999px;background:#B91C1C;color:#FFFFFF;font-size:15px;font-weight:500;display:flex;align-items:center;justify-content:center">Cancel hotel</a></div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

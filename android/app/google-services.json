@@ -1,44 +1,26 @@
 {
   "project_info": {
-    "project_number": "935718501281",
-    "project_id": "employee-self-service-a4567",
-    "storage_bucket": "employee-self-service-a4567.appspot.com"
+    "project_number": "383214534621",
+    "project_id": "ess-mobile-laravel",
+    "storage_bucket": "ess-mobile-laravel.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:935718501281:android:20a3851432e6954af4a9e0",
+        "mobilesdk_app_id": "1:383214534621:android:aa466ca68b1c66741bc034",
         "android_client_info": {
-          "package_name": "app.employee_self_service"
+          "package_name": "app.informance_self_service"
         }
       },
-      "oauth_client": [
-        {
-          "client_id": "935718501281-spmtvk0iol27c94r3v8p6ok98to09ok1.apps.googleusercontent.com",
-          "client_type": 1,
-          "android_info": {
-            "package_name": "app.employee_self_service",
-            "certificate_hash": "5bdd795d776ec117d3aada71be507ff0d2596ff8"
-          }
-        },
-        {
-          "client_id": "935718501281-5u8dup36tb4f72309rqql8m7c97dp8bj.apps.googleusercontent.com",
-          "client_type": 3
-        }
-      ],
+      "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyDSMDsFhTuBiYUeOGeoi84oAwZjfHpu0ic"
+          "current_key": "AIzaSyA4ayay1Mxpn6fkIs1yi6gdel21Dbwk5ps"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": [
-            {
-              "client_id": "935718501281-5u8dup36tb4f72309rqql8m7c97dp8bj.apps.googleusercontent.com",
-              "client_type": 3
-            }
-          ]
+          "other_platform_oauth_client": []
         }
       }
     }

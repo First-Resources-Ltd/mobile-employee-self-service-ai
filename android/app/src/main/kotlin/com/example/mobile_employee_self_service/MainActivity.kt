@@ -1,4 +1,4 @@
-package app.employee_self_service
+package app.informance_self_service
 
 import io.flutter.embedding.android.FlutterFragmentActivity
 import io.flutter.embedding.engine.FlutterEngine

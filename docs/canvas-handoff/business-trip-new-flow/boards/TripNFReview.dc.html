@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trip summary</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}a:hover{opacity:.85}
+svg{display:block}
+.cap{font-size:12px;color:#64748B}
+.grp{font-size:12px;color:#64748B;padding:14px 0 8px}
+.card{display:flex;flex-direction:column;gap:10px;border:1px solid #E2E8F0;border-radius:16px;padding:14px;margin-bottom:10px;background:#FFFFFF}
+.ic{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex:none}
+.tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.t1{font-size:14px;font-weight:500}
+.t2{font-size:12px;color:#64748B}
+.kv{display:flex;font-size:13px;gap:8px}
+.kv span:first-child{width:84px;color:#64748B;flex:none}
+.badge{font-size:11.5px;font-weight:600;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.more{width:32px;height:32px;border:0;background:none;color:#64748B;display:flex;align-items:center;justify-content:center;padding:0;border-radius:999px;margin:-4px -6px 0 0}
+.row{width:100%;display:flex;align-items:center;gap:12px;padding:14px 0;border:0;border-bottom:1px solid #E2E8F0;background:none;font-family:inherit;text-align:left;color:#0A0F2C}
+.row .lb{width:112px;font-size:14px;color:#64748B;flex:none}
+.row .vl{flex:1;font-size:14px;font-weight:500}
+.fld{display:flex;flex-direction:column;gap:6px;padding:14px 0;border-bottom:1px solid #E2E8F0}
+.fld label{font-size:13px;color:#64748B}
+.fld input,.fld textarea{border:0;padding:0;font-family:inherit;font-size:15px;color:#0A0F2C;outline:none;background:transparent;resize:none}
+.sec{font-size:15px;font-weight:600;padding:18px 0 2px}
+.req{color:#B91C1C}
+.seg{display:grid;gap:4px;padding:4px;border-radius:999px;background:#F1F5F9}
+.seg button{height:38px;border:0;border-radius:999px;background:transparent;color:#334155;font-family:inherit;font-size:13px}
+.seg button[aria-checked=true]{background:#0A0F2C;color:#FFFFFF;font-weight:500}
+.sw{width:48px;height:28px;border:0;border-radius:999px;position:relative;flex:none;padding:0}
+.chip{height:32px;padding:0 14px;border-radius:999px;font-family:inherit;font-size:13px;white-space:nowrap;flex:none}
+.btn{height:40px;border-radius:999px;font-family:inherit;font-size:13px;font-weight:500;flex:1}
+
+</style>
+</helmet>
+<div style="width:390px;height:1082px;box-sizing:border-box;position:relative;overflow:hidden;background:#FFFFFF;font-family:'Geist',system-ui,sans-serif;color:#0A0F2C">
+<div style="background:radial-gradient(140% 110% at 90% 100%,#4F8DF5 0%,#1E3A8A 35%,#0B1240 65%,#04061A 100%);color:#FFFFFF;padding:12px 16px 46px;display:flex;flex-direction:column;gap:14px"><div style="display:flex;align-items:center;justify-content:space-between;min-height:40px"><a href="TripNFHotel.dc.html" aria-label="Back" style="width:40px;height:40px;margin-left:-10px;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></a><span style="font-size:12px;color:rgba(255,255,255,.75)">New trip request</span></div><span style="font-size:10.5px;letter-spacing:.08em;color:rgba(255,255,255,.75)">SUMMARY</span><div style="font-size:30px;font-weight:300;letter-spacing:-.02em;line-height:1.15">Check before sending</div></div><div style="background:#FFFFFF;border-radius:24px 24px 0 0;margin-top:-24px;position:relative;padding:16px 16px 110px"><div style="display:flex;flex-direction:column;gap:10px"><div style="display:flex;gap:10px;align-items:flex-start;background:#F8FAFC;border-radius:12px;padding:10px 12px;font-size:12.5px;line-height:1.5;color:#334155"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span>Budi Santoso approves first, then Office Management books the ticket and hotel.</span></div><section class="card" aria-label="Trip information" style="margin-bottom:0;gap:0px"><div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:4px"><span style="font-size:14px;font-weight:600">Trip information</span><a href="TripNFMain.dc.html" style="font-size:13px;font-weight:500;color:#1D4ED8">Edit</a></div><div class="kv" style="padding:5px 0;font-size:14px"><span>For</span><span>Employee</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Traveller</span><span>Andi Pratama · NIK 20180233</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Approver</span><span>Budi Santoso</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Company</span><span>Head Office Jakarta</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Purpose</span><span>Audit of field office</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Trip date</span><span>Tue 20 Oct 2026 – Fri 23 Oct 2026</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Trip type</span><span>International</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Request</span><span>Both</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Route type</span><span>Round trip</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Route</span><span>Jakarta ⇄ Singapore</span></div></section><section class="card" aria-label="Transport" style="margin-bottom:0;gap:0px"><div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:4px"><span style="font-size:14px;font-weight:600">Transport</span><a href="TripNFTransport.dc.html" style="font-size:13px;font-weight:500;color:#1D4ED8">Edit</a></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Passengers</span><span>Andi Pratama</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Passport</span><span>A1234567 · until Mon 12 Mar 2029</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Ticket 1</span><span>Airplane · Any</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Route</span><span>CGK → SIN</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Depart</span><span>Tue 20 Oct 07:00</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Return</span><span>SIN → CGK · Fri 23 Oct 17:00</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Notes</span><span>Window seat</span></div></section><section class="card" aria-label="Accommodation" style="margin-bottom:0;gap:0px"><div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:4px"><span style="font-size:14px;font-weight:600">Accommodation</span><a href="TripNFHotel.dc.html" style="font-size:13px;font-weight:500;color:#1D4ED8">Edit</a></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Hotel</span><span>Aston Singapore</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Dates</span><span>Tue 20 Oct – Fri 23 Oct · 3 nights</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Rooms</span><span>1</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Smoking</span><span>Non-smoking</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Guests</span><span>Andi Pratama</span></div><div class="kv" style="padding:5px 0;font-size:14px"><span>Requests</span><span>Non-smoking, late check-in</span></div></section></div></div><div style="position:absolute;left:0;right:0;bottom:0;padding:12px 16px 24px;background:#FFFFFF;border-top:1px solid #F1F5F9;display:grid;grid-template-columns:1fr 2fr;gap:8px"><a href="TripNFHotel.dc.html" style="height:54px;border:1px solid #E2E8F0;border-radius:999px;box-sizing:border-box;background:#FFFFFF;color:#0A0F2C;font-size:15px;display:flex;align-items:center;justify-content:center">Back</a><a href="TripNFSubmit.dc.html" style="height:54px;border-radius:999px;background:#0A0F2C;color:#FFFFFF;font-size:15px;font-weight:500;display:flex;align-items:center;justify-content:center">Confirm &amp; submit</a></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1082}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

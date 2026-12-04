@@ -1,0 +1,36 @@
+{
+ "boards": {
+  "ApprovalList.dc.html": {
+   "h": 1680,
+   "page": "old",
+   "title": "Approvals · one card per type + Approve all · replaces the old ApprovalList",
+   "w": 390,
+   "x": 1477,
+   "y": 16587
+  },
+  "ApproveAllConfirm.dc.html": {
+   "h": 844,
+   "page": "old",
+   "title": "MSS · approve all confirm · new",
+   "w": 390,
+   "x": 15577,
+   "y": 16587
+  },
+  "ApproveAllProgress.dc.html": {
+   "h": 844,
+   "page": "old",
+   "title": "MSS · approve all progress · new",
+   "w": 390,
+   "x": 16047,
+   "y": 16587
+  },
+  "ApproveAllResult.dc.html": {
+   "h": 844,
+   "page": "old",
+   "title": "MSS · approve all result · new",
+   "w": 390,
+   "x": 16517,
+   "y": 16587
+  }
+ }
+}
